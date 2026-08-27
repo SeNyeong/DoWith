@@ -1,52 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="광운대학교 봉사동아리 Do-With의 공식 홈페이지입니다. 주요 활동, 사진첩, 가입 문의 등 다양한 정보를 확인하세요.">
-    <meta name="keywords" content="두윗, Do-With, 광운대학교, 봉사동아리, 봉사, 동아리, 서울동행">
-    <meta name="author" content="Do-With Club">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="광운대학교 봉사동아리 Do-With의 공식 홈페이지입니다. 주요 활동, 사진첩, 가입 문의 등 다양한 정보를 확인하세요."
+    />
+    <meta
+      name="keywords"
+      content="두윗, Do-With, 광운대학교, 봉사동아리, 봉사, 동아리, 서울동행"
+    />
+    <meta name="author" content="Do-With Club" />
     <title>가입 문의 - Do-With</title>
-    <link rel="icon" href="D.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="icon" href="D.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-HL9QRYWRCS"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
 
+      gtag("config", "G-HL9QRYWRCS");
+    </script>
+  </head>
+  <body>
     <header>
-        <h1>Do-With 동아리</h1>
-        <p class="subtitle">함께 배우고, 함께 성장하는 우리</p>
-        <button onclick="toggleDarkMode()" class="dark-mode-btn">🌙 다크모드 전환</button>
+      <div>
+        <h1>Do-With</h1>
+        <p class="subtitle">함께 배우고 성장하는 우리</p>
+      </div>
+      <button onclick="toggleDarkMode()" class="dark-mode-btn">🌙</button>
     </header>
 
     <nav>
-        <a href="index.html">홈</a>
-        <a href="about.html">소개</a>
-        <a href="dog.html">유기견 사진첩</a>
-        <a href="schedule.html">주요 일정</a>
-        <a href="join.html">가입문의</a>
+      <a href="index.html"><span class="icon">🏠</span><span>홈</span></a>
+      <a href="about.html"><span class="icon">📢</span><span>소개</span></a>
+      <a href="photo.html"><span class="icon">🐶</span><span>사진첩</span></a>
+      <a href="schedule.html"><span class="icon">📅</span><span>일정</span></a>
+      <a href="join.html" class="active"
+        ><span class="icon">✨</span><span>가입</span></a
+      >
     </nav>
 
     <main class="contact-page">
-        <section>
-            <div class="section-header">
-                <h2>✨ 두윗에 관심 있는 당신을 환영합니다!</h2>
-            </div>
-            <div class="contact">
-                <p>궁금한 점이나 가입 신청은 아래 연락처를 이용해주세요:</p>
-                <ul>
-                    <li>☎️ 전화번호: <a href="">010-2511-4361</a></li>
-                    <li>📸 인스타그램 DM: <a href="https://www.instagram.com/do_with_kw/" target="_blank">@do_with_kw</a></li>
-                    <li>📋 가입폼: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeZ6kg_rGUeeWlohfY6LY-o7G8r2nzfw5kk6nbsqKVZk_xyaA/viewform" target="_blank">Google 지원서 링크</a></li>
-                </ul>
-            </div>
-        </section>
+      <section>
+        <div class="section-header">
+          <h2>✨ 두윗에 관심 있는 당신을 환영합니다!</h2>
+        </div>
+        <div class="contact">
+          <p>궁금한 점이나 가입 신청은 아래 연락처를 이용해주세요:</p>
+          <ul>
+            <li>☎️ 전화번호: <a href="">010-5103-6753</a></li>
+            <li>
+              📸 인스타그램 DM:
+              <a href="https://www.instagram.com/do_with_kw/" target="_blank"
+                >@do_with_kw</a
+              >
+            </li>
+            <li>
+              📋 가입폼:
+              <a href="https://forms.gle/xMup9qo8QLpp3q347" target="_blank"
+                >Google 지원서 링크</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Do-With 동아리. All rights reserved.</p>
+      <p>&copy; 2026 Do-With 동아리. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
-
-</body>
+  </body>
 </html>

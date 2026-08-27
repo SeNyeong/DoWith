@@ -1,69 +1,69 @@
 // 페이지 로드 시 저장된 테마 확인 및 슬라이드 쇼 시작
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. 다크 모드 테마 확인
-    if (localStorage.getItem('theme') === 'dark') {
-        document.body.classList.add('dark-mode');
-    }
+document.addEventListener("DOMContentLoaded", () => {
+  // 1. 다크 모드 테마 확인
+  if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark-mode");
+  }
 
-    // 2. 갤러리 섹션이 있을 때 슬라이드 쇼 시작
-    if (document.getElementById('gallery-img')) {
-        startSlideshow();
-    }
+  // 2. 갤러리 섹션이 있을 때 슬라이드 쇼 시작
+  if (document.getElementById("gallery-img")) {
+    startSlideshow();
+  }
 });
 
 // 다크모드 토글 함수
 function toggleDarkMode() {
-    document.body.classList.toggle('dark-mode');
-    // 로컬 스토리지에 테마 저장 또는 제거
-    if (document.body.classList.contains('dark-mode')) {
-        localStorage.setItem('theme', 'dark');
-    } else {
-        localStorage.removeItem('theme');
-    }
+  document.body.classList.toggle("dark-mode");
+  // 로컬 스토리지에 테마 저장 또는 제거
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.removeItem("theme");
+  }
 }
 
 // 페이지 로드 시 저장된 테마 확인 및 슬라이드 쇼 시작
-document.addEventListener('DOMContentLoaded', () => {
-    // 다크 모드 테마 확인
-    if (localStorage.getItem('theme') === 'dark') {
-        document.body.classList.add('dark-mode');
-    }
+document.addEventListener("DOMContentLoaded", () => {
+  // 다크 모드 테마 확인
+  if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark-mode");
+  }
 
-    // 갤러리 섹션이 있을 때 슬라이드 쇼 시작
-    if (document.getElementById('gallery-img')) {
-        showSlides(currentIndex); // 첫 번째 이미지 표시
-        startAutoSlide(); // 자동 슬라이드 시작
-    }
+  // 갤러리 섹션이 있을 때 슬라이드 쇼 시작
+  if (document.getElementById("gallery-img")) {
+    showSlides(currentIndex); // 첫 번째 이미지 표시
+    startAutoSlide(); // 자동 슬라이드 시작
+  }
 });
 
 // 다크모드 토글 함수 (기존 코드 유지)
 function toggleDarkMode() {
-    document.body.classList.toggle('dark-mode');
-    if (document.body.classList.contains('dark-mode')) {
-        localStorage.setItem('theme', 'dark');
-    } else {
-        localStorage.removeItem('theme');
-    }
+  document.body.classList.toggle("dark-mode");
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.removeItem("theme");
+  }
 }
 
 // --- 새로운 캐러셀 슬라이드 쇼 코드 ---
 
-document.addEventListener('DOMContentLoaded', () => {
-    // 다크 모드 테마 확인
-    if (localStorage.getItem('theme') === 'dark') {
-        document.body.classList.add('dark-mode');
-    }
+document.addEventListener("DOMContentLoaded", () => {
+  // 다크 모드 테마 확인
+  if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark-mode");
+  }
 
-    // 캐러셀이 있는 페이지에서만 스크립트 실행
-    const track = document.querySelector('.carousel-track');
-    if (track) {
-        slides = Array.from(track.children);
-        moveToSlide(track, slides[0]); // 첫 번째 슬라이드로 시작
-        startAutoSlide(); // 자동 슬라이드 시작
-    }
+  // 캐러셀이 있는 페이지에서만 스크립트 실행
+  const track = document.querySelector(".carousel-track");
+  if (track) {
+    slides = Array.from(track.children);
+    moveToSlide(track, slides[0]); // 첫 번째 슬라이드로 시작
+    startAutoSlide(); // 자동 슬라이드 시작
+  }
 });
 
-let slides;
+/* let slides;
 let currentIndex = 0;
 let slideInterval;
 
@@ -100,14 +100,14 @@ function startAutoSlide() {
     slideInterval = setInterval(() => {
         plusSlides(1);
     }, 4000); // 4초마다 이미지 변경
-}
+} */
 
 // 다크모드 토글 함수 (기존 코드 유지)
 function toggleDarkMode() {
-    document.body.classList.toggle('dark-mode');
-    if (document.body.classList.contains('dark-mode')) {
-        localStorage.setItem('theme', 'dark');
-    } else {
-        localStorage.removeItem('theme');
-    }
+  document.body.classList.toggle("dark-mode");
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.removeItem("theme");
+  }
 }

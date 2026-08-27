@@ -1,136 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="광운대학교 봉사동아리 Do-With의 공식 홈페이지입니다. 주요 활동, 사진첩, 가입 문의 등 다양한 정보를 확인하세요.">
-    <meta name="keywords" content="두윗, Do-With, 광운대학교, 봉사동아리, 봉사, 동아리, 서울동행">
-    <meta name="author" content="Do-With Club">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="광운대학교 봉사동아리 Do-With의 공식 홈페이지입니다. 주요 활동, 사진첩, 가입 문의 등 다양한 정보를 확인하세요."
+    />
+    <meta
+      name="keywords"
+      content="두윗, Do-With, 광운대학교, 봉사동아리, 봉사, 동아리, 서울동행"
+    />
+    <meta name="author" content="Do-With Club" />
     <title>Do-With 동아리 홈페이지</title>
-    <link rel="icon" href="D.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="icon" href="D.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-HL9QRYWRCS"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
 
+      gtag("config", "G-HL9QRYWRCS");
+    </script>
+  </head>
+  <body>
     <header>
-        <h1>Do-With 동아리</h1>
-        <p class="subtitle">함께 배우고, 함께 성장하는 우리</p>
-        <button onclick="toggleDarkMode()" class="dark-mode-btn">🌙 다크모드 전환</button>
+      <div>
+        <h1>Do-With</h1>
+        <p class="subtitle">함께 배우고 성장하는 우리</p>
+      </div>
+      <button onclick="toggleDarkMode()" class="dark-mode-btn">🌙</button>
     </header>
 
     <nav>
-        <a href="index.html">홈</a>
-        <a href="about.html">소개</a>
-        <a href="dog.html">유기견 사진첩</a>
-        <a href="schedule.html">주요 일정</a>
-        <a href="join.html">가입문의</a>
+      <a href="index.html" class="active">
+        <span class="icon">🏠</span>
+        <span>홈</span>
+      </a>
+      <a href="about.html">
+        <span class="icon">📢</span>
+        <span>소개</span>
+      </a>
+      <a href="photo.html">
+        <span class="icon">🐶</span>
+        <span>사진첩</span>
+      </a>
+      <a href="schedule.html">
+        <span class="icon">📅</span>
+        <span>일정</span>
+      </a>
+      <a href="join.html">
+        <span class="icon">✨</span>
+        <span>가입</span>
+      </a>
     </nav>
 
-    
-<main>
-    <section id="gallery">
+    <main>
+      <section id="gallery">
         <div class="section-header">
-            <h2>📸 동아리 사진첩</h2>
-            <a href="photo.html" class="more-link">더보기 &rsaquo;</a>
+          <h2>📸 동아리 사진첩</h2>
+          <a href="photo.html" class="more-link">더보기 &rsaquo;</a>
         </div>
-        
-        <div class="carousel-container">
-            <div class="carousel-track-container">
-                <ul class="carousel-track">
-                    <li class="carousel-slide">
-                        <figure>
-                            <a href="https://www.instagram.com/p/DHghIFvyhB_/?img_index=1" target="_blank" rel="noopener noreferrer">
-                                <img src="images/photo1.jpg" alt="개강총회">
-                            </a>
-                            <figcaption>개강총회</figcaption>
-                        </figure>
-                    </li>
-                    <li class="carousel-slide">
-                        <figure>
-                            <a href="https://www.instagram.com/p/DJFEU2sSHKT/?img_index=1" target="_blank" rel="noopener noreferrer">
-                                <img src="images/photo2.jpg" alt="봄 MT">
-                            </a>
-                            <figcaption>봄 MT</figcaption>
-                        </figure>
-                    </li>
-                    <li class="carousel-slide">
-                        <figure>
-                            <a href="https://www.instagram.com/p/DKUQBjvyZk0/?img_index=1" target="_blank" rel="noopener noreferrer">
-                                <img src="images/photo3.jpg" alt="유기견 봉사">
-                            </a>
-                            <figcaption>유기견 봉사</figcaption>
-                        </figure>
-                    </li>
-                    <li class="carousel-slide">
-                        <figure>
-                            <a href="https://www.instagram.com/p/DKRXEJBy3rg/?img_index=1" target="_blank" rel="noopener noreferrer">
-                                <img src="images/photo4.jpg" alt="플로깅 봉사">
-                            </a>
-                            <figcaption>플로깅 봉사</figcaption>
-                        </figure>
-                    </li>
-                </ul>
-            </div>
 
-            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        <div class="carousel-container">
+          <div class="carousel-track-container">
+            <ul class="carousel-track">
+              <li class="carousel-slide">
+                <figure>
+                  <a
+                    href="https://www.instagram.com/p/DV3HaOqknH3/?img_index=1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="images/개총.png" alt="개강총회" />
+                  </a>
+                  <figcaption>개강총회</figcaption>
+                </figure>
+              </li>
+              <li class="carousel-slide">
+                <figure>
+                  <a
+                    href="https://www.instagram.com/p/DXF5ihckmFD/?img_index=1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="images/봄MT.png" alt="봄 MT" />
+                  </a>
+                  <figcaption>봄 MT</figcaption>
+                </figure>
+              </li>
+              <li class="carousel-slide">
+                <figure>
+                  <a
+                    href="https://www.instagram.com/p/DWgHogpkpMg/?img_index=7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="images/유기견봉사.png" alt="유기견 봉사" />
+                  </a>
+                  <figcaption>유기견 봉사</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+
+          <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides(1)">&#10095;</a>
         </div>
-    </section>
-        <section id="schedule-section">
-            <h2>📆 1학기 주요 일정</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>날짜</th>
-                        <th>행사</th>
-                        <th>비고</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>3월 14일</td>
-                        <td>1학기 개강총회</td>
-                        <td>비마관 401-1호</td>
-                    </tr>
-                    <tr>
-                        <td>3월 22일, 3월 25일, 5월 18일, 5월 25일</td>
-                        <td>유기견 봉사</td>
-                        <td>양주 유기견 쉼터</td>
-                    </tr>
-                    <tr>
-                        <td>4월 4일~4월 5일</td>
-                        <td>봄 MT</td>
-                        <td>대성리</td>
-                    </tr>
-                    <tr>
-                        <td>5월 11일</td>
-                        <td>플로깅 봉사</td>
-                        <td>석계역-광운대역</td>
-                    </tr>
-                    <tr>
-                        <td>5월 17일</td>
-                        <td>사랑의 도시락 봉사</td>
-                        <td>비마관</td>
-                    </tr>
-                    <tr>
-                        <td>6월 20일</td>
-                        <td>1학기 종강총회</td>
-                        <td>비마관 401-1호</td>
-                    </tr>
-                    <tr>
-                        <td>7월 15일~7월16일</td>
-                        <td>여름 여행</td>
-                        <td>을왕리</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+      </section>
+      <section>
+        <div class="section-header">
+          <h2>📅 2026년 2학기 주요 일정</h2>
+          <a href="schedule.html" class="more-link">더보기 ></a>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>날짜</th>
+              <th>행사</th>
+              <th>비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9월 5일</td>
+              <td>도봉동 청소년축제</td>
+              <td>도봉동청소년문화의집</td>
+            </tr>
+            <tr>
+              <td>9월 9일</td>
+              <td>2학기 개강총회</td>
+              <td>비마관(뒤풀이:포차천국)</td>
+            </tr>
+            <tr>
+              <td>9월 11일</td>
+              <td>발달장애인 댄스 경연 대회</td>
+              <td>광운대학교 동해문화예술관 소극장</td>
+            </tr>
+            <tr>
+              <td>9월 12일</td>
+              <td>꿈나르샤 청소년축제</td>
+              <td>공릉근린공원</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Do-With 동아리. All rights reserved.</p>
+      <p>&copy; 2026 Do-With 동아리. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
